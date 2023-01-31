@@ -8,7 +8,7 @@ This is a quick wiki for some old ports/forks of Jython.
 Main things are:
 
   * See https://hg.sr.ht/~clach04/jython/rev/2.2 for code - [Patched jython 2.2.1](https://github.com/clach04/jython/releases/tag/v2.2.1) for Java 1.4 - support more modern Windows operating systems and Python code; Windows 7, 8 and 10 support, adds libraries to make running code easier (e.g. logging, shlex.split(), optparse/optik, and Decimal) - see patch_jython221.py  for how to build a new jar file
-  * [Patched jython 2.5.1](https://github.com/clach04/jython/releases/tag/v2.5.1) for Java 5 - remove PyDoc, pydoc as included with 2.5.1 does NOT work, causing failures with things like CherryPy if it finds a pydoc implementation (it works fine if its missing, it expects it to work if it is present). This was built by hand by removing pydoc.
+  * [Patched jython 2.5.1](https://github.com/clach04/jython/releases/tag/v2.5.1) for Java 5 - remove PyDoc, pydoc as included with 2.5.1 does NOT work, causing failures with things like [(older) CherryPy release](https://github.com/clach04/cherrypy/releases/edit/v3.8.2_modjy) if it finds a pydoc implementation (it works fine if its missing, it expects it to work if it is present). This was built by hand by removing pydoc.
 
 Get pre-built jar files from https://bitbucket.org/clach04/jython/downloads/
 
